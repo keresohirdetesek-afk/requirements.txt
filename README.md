@@ -1,1 +1,3 @@
-# requirements.txt
+Flask
+flask-cors
+pdfplumber
